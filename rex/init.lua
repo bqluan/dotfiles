@@ -1,2 +1,2 @@
--- Load custom key bindings
+require("actions")
 require("keys")
