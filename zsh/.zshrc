@@ -27,6 +27,7 @@ source $(brew --prefix)/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 alias ..="cd .."
 alias ...="cd ../.."
 alias c="clear"
+alias dc="docker compose"
 alias dps="docker ps -a"
 alias ff="fastfetch"
 alias j="__zoxide_z"
@@ -44,5 +45,5 @@ alias zl="zellij ls"
 
 # Coding agents - pi
 alias ds="pi --model deepseek/deepseek-flash --thinking high"
-alias glm="pi --model zai-coding-cn/glm-5.3-flash --thinking high"
+alias glm="pi --model zai-coding-cn/glm-5.4 --thinking high"
 alias gpt="pi --model openai/gpt-6.2-sol --thinking medium"
