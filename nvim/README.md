@@ -6,6 +6,7 @@ A minimal Neovim configuration built on **Neovim >= 0.12** using the built-in `v
 
 - Neovim >= 0.12
 - [fzf](https://github.com/junegunn/fzf) (for fzf-lua)
+- [ripgrep](https://github.com/BurntSushi/ripgrep) (`rg`, for live grep)
 - [lazygit](https://github.com/jesseduffield/lazygit) (for git integration)
 - Language servers (manually installed, as needed):
   - [gopls](https://go.dev/gopls) — Go
@@ -14,8 +15,19 @@ A minimal Neovim configuration built on **Neovim >= 0.12** using the built-in `v
   - [svelte-language-server](https://github.com/sveltejs/language-tools) — Svelte
   - [typescript-language-server](https://github.com/typescript-language-server/typescript-language-server) — JavaScript / TypeScript
 - Formatters (manually installed, as needed):
+  - [gofmt](https://pkg.go.dev/cmd/gofmt) — Go (ships with the Go toolchain)
   - [prettier](https://github.com/prettier/prettier) — JavaScript, TypeScript, etc.
   - [stylua](https://github.com/JohnnyMorganz/StyLua) — Lua
+
+## Installation
+
+To use this configuration, create a symlink from Neovim's config directory to this directory; by default Neovim looks for its configuration in `~/.config/nvim`. Run this command to link it:
+
+```bash
+ln -sf "$(pwd)" ~/.config/nvim
+```
+
+On first launch, plugins pinned in `nvim-pack-lock.json` are installed automatically.
 
 ## Keymaps
 
