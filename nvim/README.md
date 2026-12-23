@@ -29,10 +29,6 @@ ln -sf "$(pwd)" ~/.config/nvim
 
 On first launch, plugins pinned in `nvim-pack-lock.json` are installed automatically.
 
-## Keymaps
-
-Leader key: `Space`
-
 ## Adding a New Plugin
 
 Create a `lua/plugins/<name>.lua` file:
